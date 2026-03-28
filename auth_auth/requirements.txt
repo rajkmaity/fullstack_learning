@@ -1,0 +1,8 @@
+requests-oauthlib
+requests
+pyotp
+qrcode[pil]
+flask
+PyJWT
+
+
