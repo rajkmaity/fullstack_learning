@@ -15,7 +15,7 @@ SECRET_KEY = os.getenv("SECRET_KEY", "your-secret-key-minimum-32-bytes-long-for-
 
 
 # Generate a JWT token
-# So the payload + secret is the token
+# the payload + secret is the token
 # using the algorithm HS256 
 
 def create_token(user_id: str) -> str:

@@ -47,3 +47,8 @@ htmlcov/
 # Misc
 .pyca
 pyca
+
+
+
+.env
+.pem
