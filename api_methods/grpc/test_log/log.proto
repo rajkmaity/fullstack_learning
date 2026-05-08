@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package logs;
+
+service LogService {
+  rpc StreamLogs (LogRequest) returns (stream LogLine);
+}
+
+message LogRequest {
+  string service_name = 1;
+}
+
+message LogLine {
+  string message = 1;
+}

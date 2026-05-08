@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package order;
+
+service OrderService {
+    rpc GetOrder (OrderRequest) returns (OrderResponse);
+    rpc TrackOrder(OrderRequest) returns (stream OrderStatus);
+}
+
+message OrderRequest {
+    int32 order_id =1 ;
+}
+
+message OrderResponse {
+    int32 order_id = 1;
+    string customer_name = 2;
+    string item = 3;
+    double amount = 4;
+    string status = 5;
+}
+
+message OrderStatus{
+    int32 order_id = 1;
+    string status = 2;
+    string message =3;
+}
