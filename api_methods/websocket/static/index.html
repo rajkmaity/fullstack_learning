@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebSocket Chat</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <h2>WebSocket Chat</h2>
+
+        <div class="login" id="loginBox">
+            <input id="usernameInput" placeholder="Enter your name" />
+            <button onclick="connect()">Join Chat</button>
+        </div>
+
+        <div class="chat-box hidden" id="chatBox">
+            <div id="messages" class="messages"></div>
+
+            <div class="input-row">
+                <input id="messageInput" placeholder="Type a message..." />
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
+
